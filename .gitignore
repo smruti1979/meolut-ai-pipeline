@@ -1,0 +1,16 @@
+### Python runtime artifacts
+
+**pycache**/  
+\*.py\[cod\]  
+\*$py.class
+
+### Local virtual environments
+
+venv/  
+.venv/  
+env/
+
+### IDE files
+
+.vscode/  
+.idea/
